@@ -5,7 +5,7 @@
 
          Specify the directory names that you wish to use for the top level subdirectory, and the hidden directory. For instance:
 
-             `./install.sh front_gate front_door`
+            `./install.sh front_gate front_door`
     3. Without logging out of your current login session (just in case this doesn't work), attempt to log in.
     4. At the 'Press RETURN to continue' prompt, enter 'init'.
     5. You should be logged in with your home directory set to the hidden directory that you specified with the install.sh script.
